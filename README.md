@@ -44,12 +44,12 @@
 
 ## Download
 
-> **Upcoming v4.0.4 GA Free Installers:** Signed Windows (`.exe` / `.msi`) and macOS (`.dmg`) **ZeroPart Free** installers are publishing to [GitHub Releases](https://github.com/zeropartcad/zeropart-free/releases) immediately upon `v4.0.4 GA` signoff. **Watch / Star** this repository to be notified automatically when the first installer drops.
+> **Latest Release — `ZeroPart Free v4.0.4 GA`:** Download the official Windows x64 installer below from [GitHub Releases](https://github.com/zeropartcad/zeropart-free/releases/tag/v4.0.4) (macOS Apple Silicon `.dmg` coming next).
 
 | Platform | Installer | Verification |
 |---|---|---|
-| **Windows 10 / 11 (x64)** | `ZeroPart-Free_4.0.4_x64-setup.exe` / `.msi` | `SHA256SUMS-free.txt` |
-| **macOS (Apple Silicon)** | `ZeroPart-Free_4.0.4_aarch64.dmg` | `SHA256SUMS-free.txt` |
+| **Windows 10 / 11 (x64)** | [`ZeroPart-Free_4.0.4_x64-setup.exe`](https://github.com/zeropartcad/zeropart-free/releases/download/v4.0.4/ZeroPart-Free_4.0.4_x64-setup.exe) · [`ZeroPart-Free_4.0.4_x64_en-US.msi`](https://github.com/zeropartcad/zeropart-free/releases/download/v4.0.4/ZeroPart-Free_4.0.4_x64_en-US.msi) | [`SHA256SUMS-free.txt`](https://github.com/zeropartcad/zeropart-free/releases/download/v4.0.4/SHA256SUMS-free.txt) |
+| **macOS (Apple Silicon)** | `ZeroPart-Free_4.0.4_aarch64.dmg` *(Upcoming)* | `SHA256SUMS-free.txt` |
 
 ---
 

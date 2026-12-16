@@ -2,13 +2,13 @@
 
 All notable changes to **ZeroPart Free** installers, starter examples, and documentation are documented here.
 
-## [Unreleased] — Upcoming `v4.0.4 GA`
+## [4.0.4] — 2026-12-17
 
-### Planned for First Public Release
-- Signed Windows (`x64` `.exe` / `.msi`) and macOS (`aarch64` `.dmg`) **ZeroPart Free** desktop installers with `SHA256SUMS-free.txt`.
-- 1-click **6-Client MCP Auto-Connect** for **Claude Code**, **Antigravity**, **Codex**, **Grok Build**, **Windsurf**, and **VS Code**.
-- Parametric B-Rep modeling (up to 15 parts in `Free`), 2D sketch DOF color discipline (`Under` / `Fully Defined` / `Over`), fail-closed visual verification, Quality Tiers (`Auto`, `L1`–`L3`), and `.stl` / `.3mf` export.
-- Permanent offline-first **Data Non-Hostage Guarantee** for `.zeropart` / `.json` designs.
+### Released
+- Published first official Windows (`x64` NSIS `.exe` and `.msi`) **ZeroPart Free v4.0.4 GA** desktop installers with `SHA256SUMS-free.txt` on [GitHub Releases](https://github.com/zeropartcad/zeropart-free/releases/tag/v4.0.4).
+- Compile-time `edition-free` enforcement: permanent personal non-commercial Free tier (up to 15 parts on new designs, 2D sketch DOF color discipline, fail-closed visual verification, Quality Tiers `Auto` & `L1`–`L3`, 7-client MCP auto-connect, basic `.stl`/`.3mf`/`.obj` export).
+- Permanent offline-first **Data Non-Hostage Guarantee** for `.zeropart` / `.json` / `.xlight` designs (opening, viewing, editing, and saving existing designs of any part count stays unlocked forever).
+- Added `PRIVACY.md` and sole proprietor legal disclosures across `LICENSE`, `EULA-FREE.txt`, and `README.md`.
 
 ## [Repository Initial Setup] — 2026-12-16
 
