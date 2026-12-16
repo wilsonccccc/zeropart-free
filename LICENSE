@@ -1,0 +1,90 @@
+ZEROPART FREE EDITION — LICENSE & END-USER LICENSE AGREEMENT (EULA)
+====================================================================
+Effective Date: 2026-12-16
+Licensor: ZeroPart (NOH KIJIN, Sole Proprietor, Republic of Korea)
+Contact: legal@zeropart.dev | https://zeropart.dev
+
+IMPORTANT — READ CAREFULLY BEFORE DOWNLOADING, INSTALLING, OR USING ZEROPART FREE.
+
+This repository distributes official ZeroPart Free desktop installers (via GitHub
+Releases), documentation, starter CAD examples, and prompt templates. ZeroPart is
+proprietary software — it is NOT open-source software.
+
+--------------------------------------------------------------------
+PART A — ZEROPART FREE SOFTWARE & BINARIES (PROPRIETARY EULA)
+--------------------------------------------------------------------
+
+1. GRANT OF LICENSE (NON-COMMERCIAL PERSONAL USE & EVALUATION)
+Subject to your compliance with this Agreement, Licensor grants you a limited,
+non-exclusive, non-transferable, revocable, royalty-free license to download,
+install, and use ZeroPart Free strictly for:
+  (a) personal, hobbyist, or non-commercial educational use; and
+  (b) internal technical evaluation of ZeroPart software prior to purchasing a
+      commercial Pro, Ultra, or Team license.
+
+Commercial production, paid client work, commercial hardware manufacturing,
+salaried engineering deliverables, or commercial service bureau usage requires
+a valid paid ZeroPart Pro, Ultra, or Team license (https://zeropart.dev).
+
+2. YOUR DESIGN DATA (DATA NON-HOSTAGE GUARANTEE)
+You retain 100% ownership and copyright of all CAD designs, sketches, models,
+and files you create with ZeroPart. ZeroPart Free operates offline-first and
+will never lock you out of opening, viewing, editing, or saving your local
+.zeropart or .json design files.
+
+3. RESTRICTIONS
+You may NOT:
+  (a) reverse engineer, decompile, disassemble, or attempt to derive source code
+      from the ZeroPart binaries, except to the extent expressly permitted by
+      mandatory applicable law;
+  (b) redistribute, resell, rent, lease, sublicense, or host ZeroPart Free as a
+      competing cloud/SaaS service without prior written consent from Licensor;
+  (c) remove, alter, or obscure copyright, trademark, or legal notices;
+  (d) use ZeroPart trademarks, logos, or brand assets (including assets/) in a
+      way that implies endorsement or affiliation without prior written consent.
+
+4. ENGINEERING, SAFETY & NON-CERTIFICATION DISCLAIMER
+ZEROPART IS A COMPUTER-AIDED DESIGN AND ANALYSIS ASSISTANCE TOOL. IT IS NOT A
+CERTIFIED PROFESSIONAL ENGINEER (PE), NOT A REGULATORY CERTIFICATION AUTHORITY,
+AND DOES NOT GUARANTEE PHYSICAL SAFETY, REGULATORY COMPLIANCE, OR FITNESS FOR
+MANUFACTURING.
+
+ALL DIMENSIONS, TOLERANCES, MATERIAL PROPERTIES, STRUCTURAL/THERMAL/FLUID
+CALCULATIONS, AI-GENERATED GEOMETRY, AND EXPORTED FILES MUST BE INDEPENDENTLY
+REVIEWED, VERIFIED, AND PHYSICALLY TESTED BY QUALIFIED HUMAN ENGINEERS BEFORE
+MANUFACTURING OR DEPLOYMENT — ESPECIALLY IN SAFETY-CRITICAL, MEDICAL,
+AUTOMOTIVE, AEROSPACE, PRESSURE-VESSEL, OR LOAD-BEARING APPLICATIONS.
+
+5. WARRANTY DISCLAIMER & LIMITATION OF LIABILITY
+ZEROPART FREE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, OR
+NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL
+LICENSOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL,
+OR EXEMPLARY DAMAGES (INCLUDING LOSS OF DATA, MANUFACTURING SCRAP, EQUIPMENT
+DAMAGE, PERSONAL INJURY, OR LOST PROFITS) ARISING FROM USE OF THE SOFTWARE.
+
+6. PRIVACY & OFFLINE OPERATION
+ZeroPart Free operates offline by default and collects zero background telemetry.
+Optional third-party AI agents (such as Claude, Gemini, OpenAI, or local models)
+that you explicitly connect via MCP or BYOK API keys are governed by your
+agreements with those respective providers.
+
+7. GOVERNING LAW
+This Agreement is governed by the laws of the Republic of Korea, without regard
+to conflict-of-law principles.
+
+--------------------------------------------------------------------
+PART B — STARTER EXAMPLES & PROMPT TEMPLATES (examples/, docs/)
+--------------------------------------------------------------------
+
+The sample CAD design files in `examples/` and prompt templates in
+`docs/PROMPT_LIBRARY.md` are provided for learning, testing, and starting your
+own projects. You are freely permitted to copy, modify, and use those example
+files and prompts in your personal or commercial CAD workflows. This permission
+applies ONLY to `examples/` and `docs/PROMPT_LIBRARY.md`, and does NOT grant any
+license to ZeroPart software binaries, source code, trademarks, or media assets.
+
+--------------------------------------------------------------------
+Copyright (c) 2026 ZeroPart (NOH KIJIN). All rights reserved.
+Full standalone EULA copy: EULA-FREE.txt

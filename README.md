@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/zeropartcad/zeropart-free/releases"><img src="https://img.shields.io/github/v/release/zeropartcad/zeropart-free?include_prereleases&label=Download&color=0ea5e9" alt="Download Latest Release" /></a>
-  <a href="EULA-FREE.txt"><img src="https://img.shields.io/badge/License-ZeroPart%20Free%20(Personal)-22c55e" alt="License" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-ZeroPart%20Free%20(Personal)-22c55e" alt="License" /></a>
   <a href="https://zeropart.dev"><img src="https://img.shields.io/badge/Website-zeropart.dev-111827" alt="Website" /></a>
   <a href="https://x.com/zeropartcad"><img src="https://img.shields.io/badge/X-@zeropartcad-000000" alt="X" /></a>
 </p>
@@ -102,7 +102,7 @@ Learn more about `Pro`, `Ultra`, and `Team` at **[zeropart.dev](https://zeropart
 
 - **[`examples/`](examples/)** — Ready-to-open parametric designs (`wall_bracket.json`, `hinged_arm.json`, `sensor_box.json`).
 - **[`docs/PROMPT_LIBRARY.md`](docs/PROMPT_LIBRARY.md)** — 20 copy-paste engineering prompts across 3D printing, mechanisms, enclosures, reverse engineering, thermal/FEA, and robotics.
-- **[`EULA-FREE.txt`](EULA-FREE.txt)** — ZeroPart Free Edition License Agreement and engineering safety disclaimer.
+- **[`LICENSE`](LICENSE)** / **[`EULA-FREE.txt`](EULA-FREE.txt)** — ZeroPart Free Edition License Agreement (Proprietary EULA) and engineering safety disclaimer.
 - **[`SECURITY.md`](SECURITY.md)** — Security vulnerability disclosure policy.
 
 ---
