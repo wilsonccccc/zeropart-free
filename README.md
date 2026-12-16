@@ -21,11 +21,11 @@
 ## Live App Demo
 
 <p align="center">
-  <img src="assets/demo.gif" alt="ZeroPart Live Desktop Demo — 55-Part FPV Quadcopter Orbit, 3D Explode & Real-Time Section Cut" width="100%" />
+  <img src="assets/demo.gif" alt="ZeroPart Live Desktop Demo — Claude Code MCP Live CAD Creation + 55-Part FPV Quadcopter Orbit, Explode & Section Cut" width="100%" />
 </p>
 
 <p align="center">
-  <sub>Real <strong>ZeroPart</strong> desktop capture (100% live viewport, no mockups): 55-part parametric 5-inch True-X FPV Quadcopter (<code>31/31 checks passed</code>), interactive 3D orbit, live 55-part explode view, real-time cross-section slicing, and live MCP AI terminal.</sub>
+  <sub>Real <strong>ZeroPart</strong> desktop capture (100% live app, no mockups): <strong>Part 1</strong> — Connected <strong>Claude Code</strong> edits a blank plate via MCP into a verified 7-feature parametric NEMA 17 stepper motor mount live in the viewport (<code>Updated → v2 · 3/3 ✓</code>). <strong>Part 2</strong> — 55-part 5-inch True-X FPV Quadcopter (<code>31/31 checks passed</code>) with real-time 3D orbit, 55-part explode view, and live cross-section slicing.</sub>
 </p>
 
 ---
