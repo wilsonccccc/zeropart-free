@@ -18,6 +18,18 @@
 
 ---
 
+## Live App Demo
+
+<p align="center">
+  <img src="assets/demo.gif" alt="ZeroPart Live Desktop Demo — 55-Part FPV Quadcopter Orbit, 3D Explode & Real-Time Section Cut" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Real <strong>ZeroPart</strong> desktop capture (100% live viewport, no mockups): 55-part parametric 5-inch True-X FPV Quadcopter (<code>31/31 checks passed</code>), interactive 3D orbit, live 55-part explode view, real-time cross-section slicing, and live MCP AI terminal.</sub>
+</p>
+
+---
+
 > **Repository Scope:** This public repository distributes official **ZeroPart Free** desktop installers ([Releases](https://github.com/NoLucas/Zeropart-demo/releases)), starter CAD designs ([`examples/`](examples/)), engineering prompt templates ([`docs/PROMPT_LIBRARY.md`](docs/PROMPT_LIBRARY.md)), and community issue tracking. ZeroPart's core engine source code is proprietary and maintained privately.
 
 ## Download
