@@ -61,7 +61,7 @@ Most "AI 3D" tools generate hollow meshes that break the moment you try to machi
 - **Fail-Closed Engineering Verification** — ZeroPart refuses to mark designs "done" when parts interfere, float, violate constraints, or skip visual inspection.
 - **100% Offline-First & Private** — Your CAD files stay on your local disk. No mandatory cloud upload, no telemetry, no account wall to open your own designs.
 - **Data Non-Hostage Guarantee** — Opening, viewing, editing, and saving your `.zeropart` / `.json` designs is **permanently free**, even if you ever downgrade from a paid edition.
-- **7-Client MCP Auto-Connect** — One-click setup for **Claude Code**, **Claude Desktop**, **Antigravity**, **Cursor**, **Codex**, **Windsurf**, and **VS Code**.
+- **7-Client MCP Auto-Connect** — One-click setup for **Claude Code**, **Antigravity**, **Cursor**, **Codex**,  **Grok build**,  **Windsurf**, and **VS Code**.
 
 ---
 
