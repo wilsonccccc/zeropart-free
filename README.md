@@ -25,7 +25,17 @@
 </p>
 
 <p align="center">
-  <sub>Real <strong>ZeroPart</strong> desktop capture (100% live app, no mockups): <strong>Part 1</strong> — Connected <strong>Claude Code</strong> edits a blank plate via MCP into a verified 7-feature parametric NEMA 17 stepper motor mount live in the viewport (<code>Updated → v2 · 3/3 ✓</code>). <strong>Part 2</strong> — 55-part 5-inch True-X FPV Quadcopter (<code>31/31 checks passed</code>) with real-time 3D orbit, 55-part explode view, and live cross-section slicing.</sub>
+  <sub><strong>Live AI → CAD Workflow (100% real ZeroPart desktop capture):</strong> Connected <strong>Claude Code</strong> edits a blank plate via MCP into a verified 7-feature parametric NEMA 17 stepper motor mount live in the viewport (<code>Updated → v2 · 3/3 ✓</code>), followed by a 55-part 5-inch True-X FPV Quadcopter (<code>31/31 checks passed</code>) with real-time 3D orbit, 55-part explode, and cross-section slicing.</sub>
+</p>
+
+### Multi-Assembly, Unified 3D MCAD + 2D PCB & Live Kinematics
+
+<p align="center">
+  <img src="assets/wow_showcase.gif" alt="ZeroPart Engineering Showcase — 44-Part 1:18 Cybertruck Explode, 58-Part BLDC Motor + 4-Layer Copper 2D PCB, and Live 60fps 20T:40T Spur Gear Meshing" width="100%" />
+</p>
+
+<p align="center">
+  <sub><strong>Real ZeroPart Desktop Captures (no renders, no mockups):</strong> (1) <strong>44-part 1:18 Multi-Assembly Electric Pickup</strong> (<code>26/26 checks passed</code>) exploding live (<code>0% → 94%</code>) to reveal skateboard battery pack, dual drive units, coilover suspension, glass canopy &amp; LED lightbars · (2) <strong>58-part 24V 5A Finned BLDC Motor + 4-Layer Driver PCB</strong> switching instantaneously from 3D mechatronics to full 4-layer copper routing (<code>F.Cu</code>–<code>In13.Cu</code>, <code>Cross-Probe: On</code>) inside the same CAD window · (3) <strong>20T:40T Involute Spur Gear Reducer</strong> (<code>26/26 ✓</code>) meshing live at 60 fps with Studio Animation Timeline &amp; kinematic curve plots.<br/><em>*Multi-assembly (&gt;15 parts), ECAD PCB routing, and animation studio features shown above are included in ZeroPart Pro / Ultra.</em></sub>
 </p>
 
 ---
