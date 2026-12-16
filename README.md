@@ -103,6 +103,7 @@ Learn more about `Pro`, `Ultra`, and `Team` at **[zeropart.dev](https://zeropart
 - **[`examples/`](examples/)** — Ready-to-open parametric designs (`wall_bracket.json`, `hinged_arm.json`, `sensor_box.json`).
 - **[`docs/PROMPT_LIBRARY.md`](docs/PROMPT_LIBRARY.md)** — 20 copy-paste engineering prompts across 3D printing, mechanisms, enclosures, reverse engineering, thermal/FEA, and robotics.
 - **[`LICENSE`](LICENSE)** / **[`EULA-FREE.txt`](EULA-FREE.txt)** — ZeroPart Free Edition License Agreement (Proprietary EULA) and engineering safety disclaimer.
+- **[`PRIVACY.md`](PRIVACY.md)** — Privacy Policy, Local-First Data Handling & Refund Policy ([zeropart.dev/privacy.html](https://zeropart.dev/privacy.html) · [zeropart.dev/refund.html](https://zeropart.dev/refund.html)).
 - **[`SECURITY.md`](SECURITY.md)** — Security vulnerability disclosure policy.
 
 ---
@@ -113,3 +114,4 @@ Learn more about `Pro`, `Ultra`, and `Team` at **[zeropart.dev](https://zeropart
 - **Email:** `support@zeropart.dev` · `hello@zeropart.dev` · `legal@zeropart.dev`
 - **X (Twitter):** [@zeropartcad](https://x.com/zeropartcad)
 - **Website:** [https://zeropart.dev](https://zeropart.dev)
+- **Operator:** ZeroPart (Sole Proprietor: NOH KIJIN · Business Reg. No. `412-70-00680` · 603-ho, 26-21, Dongtanjungsimsangga 2-gil, Dongtan-gu, Hwaseong-si, Gyeonggi-do, Republic of Korea)

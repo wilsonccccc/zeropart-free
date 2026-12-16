@@ -1,6 +1,8 @@
 ZEROPART FREE EDITION — END-USER LICENSE AGREEMENT (EULA)
 Effective Date: 2026-12-16
 Licensor: ZeroPart (NOH KIJIN, Sole Proprietor, Republic of Korea)
+Business Registration No.: 412-70-00680
+Address: 603-ho, 26-21, Dongtanjungsimsangga 2-gil, Dongtan-gu, Hwaseong-si, Gyeonggi-do, Republic of Korea
 Contact: legal@zeropart.dev | https://zeropart.dev
 
 IMPORTANT — READ CAREFULLY BEFORE INSTALLING OR USING ZEROPART FREE.
@@ -64,3 +66,4 @@ This Agreement is governed by the laws of the Republic of Korea, without regard
 to conflict-of-law principles.
 
 Copyright (c) 2026 ZeroPart (NOH KIJIN). All rights reserved.
+Privacy & Refund Policy: PRIVACY.md | https://zeropart.dev/privacy.html | https://zeropart.dev/refund.html
