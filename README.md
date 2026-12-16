@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NoLucas/Zeropart-demo/releases"><img src="https://img.shields.io/github/v/release/NoLucas/Zeropart-demo?include_prereleases&label=Download&color=0ea5e9" alt="Download Latest Release" /></a>
+  <a href="https://github.com/zeropartcad/Zeropart-demo/releases"><img src="https://img.shields.io/github/v/release/zeropartcad/Zeropart-demo?include_prereleases&label=Download&color=0ea5e9" alt="Download Latest Release" /></a>
   <a href="EULA-FREE.txt"><img src="https://img.shields.io/badge/License-ZeroPart%20Free%20(Personal)-22c55e" alt="License" /></a>
   <a href="https://zeropart.dev"><img src="https://img.shields.io/badge/Website-zeropart.dev-111827" alt="Website" /></a>
   <a href="https://x.com/zeropartcad"><img src="https://img.shields.io/badge/X-@zeropartcad-000000" alt="X" /></a>
@@ -40,11 +40,11 @@
 
 ---
 
-> **Repository Scope:** This public repository distributes official **ZeroPart Free** desktop installers ([Releases](https://github.com/NoLucas/Zeropart-demo/releases)), starter CAD designs ([`examples/`](examples/)), engineering prompt templates ([`docs/PROMPT_LIBRARY.md`](docs/PROMPT_LIBRARY.md)), and community issue tracking. ZeroPart's core engine source code is proprietary and maintained privately.
+> **Repository Scope:** This public repository distributes official **ZeroPart Free** desktop installers ([Releases](https://github.com/zeropartcad/Zeropart-demo/releases)), starter CAD designs ([`examples/`](examples/)), engineering prompt templates ([`docs/PROMPT_LIBRARY.md`](docs/PROMPT_LIBRARY.md)), and community issue tracking. ZeroPart's core engine source code is proprietary and maintained privately.
 
 ## Download
 
-> **Upcoming v4.0.4 GA Free Installers:** Signed Windows (`.exe` / `.msi`) and macOS (`.dmg`) **ZeroPart Free** installers are publishing to [GitHub Releases](https://github.com/NoLucas/Zeropart-demo/releases) immediately upon `v4.0.4 GA` signoff. **Watch / Star** this repository to be notified automatically when the first installer drops.
+> **Upcoming v4.0.4 GA Free Installers:** Signed Windows (`.exe` / `.msi`) and macOS (`.dmg`) **ZeroPart Free** installers are publishing to [GitHub Releases](https://github.com/zeropartcad/Zeropart-demo/releases) immediately upon `v4.0.4 GA` signoff. **Watch / Star** this repository to be notified automatically when the first installer drops.
 
 | Platform | Installer | Verification |
 |---|---|---|
@@ -67,7 +67,7 @@ Most "AI 3D" tools generate hollow meshes that break the moment you try to machi
 
 ## 60-Second Quickstart
 
-1. **Install** `ZeroPart Free` from [Releases](https://github.com/NoLucas/Zeropart-demo/releases) and launch the app.
+1. **Install** `ZeroPart Free` from [Releases](https://github.com/zeropartcad/Zeropart-demo/releases) and launch the app.
 2. **Connect Your AI (1 Click)** — In the Welcome dialog (or *Settings → AI & MCP*), click **Connect** for your AI client (`Claude Code`, `Claude Desktop`, `Antigravity`, `Cursor`, `Codex`, `Windsurf`, or `VS Code`).
 3. **Open a Starter or Prompt** — Open any file in [`examples/`](examples/) (such as [`wall_bracket.json`](examples/wall_bracket.json) or [`hinged_arm.json`](examples/hinged_arm.json)), or paste a prompt from [`docs/PROMPT_LIBRARY.md`](docs/PROMPT_LIBRARY.md) into your AI client.
 4. **Pick a Quality Tier** — Choose `Auto` (AI selects the right level) or `L1`–`L3` right in the composer, inspect the live 3D model, and export `.stl` / `.3mf`.
