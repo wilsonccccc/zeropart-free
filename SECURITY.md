@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Only the latest published release of **ZeroPart Free** on [GitHub Releases](https://github.com/zeropartcad/Zeropart-demo/releases) receives security updates.
+Only the latest published release of **ZeroPart Free** on [GitHub Releases](https://github.com/zeropartcad/zeropart-free/releases) receives security updates.
 
 ## Reporting a Vulnerability
 
@@ -21,6 +21,6 @@ We acknowledge valid security reports within **72 hours** and coordinate disclos
 
 ## Binary Integrity
 
-All official installers published in [GitHub Releases](https://github.com/zeropartcad/Zeropart-demo/releases) include:
+All official installers published in [GitHub Releases](https://github.com/zeropartcad/zeropart-free/releases) include:
 - Authenticode / Apple Developer code signatures (where applicable); and
 - Verified SHA-256 checksums in `SHA256SUMS-free.txt`.
