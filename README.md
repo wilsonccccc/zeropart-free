@@ -61,14 +61,14 @@ Most "AI 3D" tools generate hollow meshes that break the moment you try to machi
 - **Fail-Closed Engineering Verification** — ZeroPart refuses to mark designs "done" when parts interfere, float, violate constraints, or skip visual inspection.
 - **100% Offline-First & Private** — Your CAD files stay on your local disk. No mandatory cloud upload, no telemetry, no account wall to open your own designs.
 - **Data Non-Hostage Guarantee** — Opening, viewing, editing, and saving your `.zeropart` / `.json` designs is **permanently free**, even if you ever downgrade from a paid edition.
-- **7-Client MCP Auto-Connect** — One-click setup for **Claude Code**, **Antigravity**,  **Codex**,  **Grok build**,  **Windsurf**, and **VS Code**.
+- **6-Client MCP Auto-Connect** — One-click setup for **Claude Code**, **Antigravity**, **Codex**, **Grok Build**, **Windsurf**, and **VS Code**.
 
 ---
 
 ## 60-Second Quickstart
 
 1. **Install** `ZeroPart Free` from [Releases](https://github.com/zeropartcad/zeropart-free/releases) and launch the app.
-2. **Connect Your AI (1 Click)** — In the Welcome dialog (or *Settings → AI & MCP*), click **Connect** for your AI client (`Claude Code`, `Claude Desktop`, `Antigravity`, `Cursor`, `Codex`, `Windsurf`, or `VS Code`).
+2. **Connect Your AI (1 Click)** — In the Welcome dialog (or *Settings → AI & MCP*), click **Connect** for your AI client (`Claude Code`, `Antigravity`, `Codex`, `Grok Build`, `Windsurf`, or `VS Code`).
 3. **Open a Starter or Prompt** — Open any file in [`examples/`](examples/) (such as [`wall_bracket.json`](examples/wall_bracket.json) or [`hinged_arm.json`](examples/hinged_arm.json)), or paste a prompt from [`docs/PROMPT_LIBRARY.md`](docs/PROMPT_LIBRARY.md) into your AI client.
 4. **Pick a Quality Tier** — Choose `Auto` (AI selects the right level) or `L1`–`L3` right in the composer, inspect the live 3D model, and export `.stl` / `.3mf`.
 
@@ -83,7 +83,7 @@ ZeroPart uses a simple, permanent 4-tier model (no credit card required for `Fre
 | License & Use | Personal / Non-Commercial | Commercial (up to 2 PCs) | Commercial R&D (up to 3 PCs) | Commercial Per-Seat |
 | Open, View, Edit & Save `.zeropart` / `.json` | Always Free | Always Free | Always Free | Always Free |
 | Parametric B-Rep Modeling & 2D Sketch DOF | Up to 15 parts | Unlimited (500–5,000+ XLM2/LOD) | Unlimited | Unlimited |
-| 7-Client MCP Auto-Connect & Visual Inspection | Included | Included | Included | Included |
+| 6-Client MCP Auto-Connect & Visual Inspection | Included | Included | Included | Included |
 | Quality Tiers (`Auto` + Explicit Levels) | `Auto`, `L1`–`L3` | `Auto`, `L1`–`L5` (Production) | `Auto`, `L1`–`L7` (Class-A & Flight) | `Auto`, `L1`–`L7` |
 | Exports | Basic STL / 3MF | STEP (AP214/242), UTF-8 DXF, 2D PDF, Slicer 3MF, Gerber, GLB, AR QR, IKEA Manual, HTML Viewer | All Pro + GPU Video Render | All Ultra |
 | SW/NX Check-Mate, Rollback, Family Table, DFM & Cost Heatmap | — | Included | Included | Included |
