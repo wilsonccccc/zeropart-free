@@ -17,7 +17,7 @@ body:
       options:
         - Desktop UI / 3D Viewport
         - Geometry / Sketch / Modeling
-        - AI / MCP Integration (Claude, Antigravity, Cursor, Codex, etc.)
+        - AI / MCP Integration (Claude Code, Antigravity, Codex, Grok Build, Windsurf, VS Code)
         - Export (STL / 3MF)
         - Installer / Auto-Updater
         - Other

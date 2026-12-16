@@ -1,6 +1,6 @@
 # ZeroPart Engineering Prompt Library (20 Ready-to-Paste Prompts)
 
-Copy and paste any prompt below into **Claude Code**, **Antigravity**, **Cursor**, **Codex**, **Windsurf**, or **VS Code** after connecting the `zeropart-cad` MCP server.
+Copy and paste any prompt below into **Claude Code**, **Antigravity**, **Codex**, **Grok Build**, **Windsurf**, or **VS Code** after connecting the `zeropart-cad` MCP server.
 
 > **Tip:** Prefix any prompt with a quality tier if you want explicit control (e.g., `Quality Tier: L3 Maker 3D Print` or `Quality Tier: L5 Production Shop`), or leave it on **`Auto`** so ZeroPart selects the optimal engineering rigor automatically.
 
