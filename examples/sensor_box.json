@@ -1,0 +1,369 @@
+{
+  "format": "xlight-design/1",
+  "name": "Sensor box",
+  "parameters": {
+    "boss_d": {
+      "value": 7.0,
+      "unit": "mm",
+      "note": "screw boss diameter"
+    },
+    "cable_d": {
+      "value": 8.0,
+      "unit": "mm",
+      "note": "cable entry"
+    },
+    "corner_r": {
+      "value": 6.0,
+      "unit": "mm",
+      "min": 3.0,
+      "max": 10.0,
+      "note": "outside corner radius"
+    },
+    "hgt": {
+      "value": 28.0,
+      "unit": "mm",
+      "min": 20.0,
+      "max": 40.0,
+      "note": "tray height"
+    },
+    "inset": {
+      "expr": "wall + boss_d / 2 - 0.5"
+    },
+    "len": {
+      "value": 80.0,
+      "unit": "mm",
+      "min": 60.0,
+      "max": 120.0,
+      "note": "outside length"
+    },
+    "lid_t": {
+      "value": 2.0,
+      "unit": "mm",
+      "min": 1.5,
+      "max": 4.0,
+      "note": "lid thickness"
+    },
+    "screw_d": {
+      "value": 2.5,
+      "unit": "mm",
+      "note": "pilot hole for an M3 self-tapping screw"
+    },
+    "wall": {
+      "value": 2.0,
+      "unit": "mm",
+      "min": 1.5,
+      "max": 4.0,
+      "note": "wall thickness"
+    },
+    "wid": {
+      "value": 50.0,
+      "unit": "mm",
+      "min": 40.0,
+      "max": 80.0,
+      "note": "outside width"
+    }
+  },
+  "parts": [
+    {
+      "name": "Tray",
+      "material": "al6061-t6",
+      "ports": {
+        "rim": {
+          "at": [
+            0.0,
+            0.0,
+            "hgt"
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "ref": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "features": [
+        {
+          "id": "body",
+          "op": "new",
+          "shape": {
+            "extrude": {
+              "outline": {
+                "rectangle": {
+                  "length": "len",
+                  "width": "wid",
+                  "corner_radius": "corner_r"
+                }
+              },
+              "height": "hgt"
+            }
+          }
+        },
+        {
+          "id": "hollow",
+          "op": "shell",
+          "thickness": "wall",
+          "open": [
+            "body.top"
+          ]
+        },
+        {
+          "id": "boss",
+          "op": "add",
+          "shape": {
+            "cylinder": {
+              "radius": "boss_d / 2",
+              "height": "hgt - wall"
+            }
+          },
+          "at": [
+            "len / 2 - inset",
+            "wid / 2 - inset",
+            "wall"
+          ],
+          "pattern": {
+            "circle": {
+              "axis": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "count": 2.0,
+              "deg": 180.0
+            }
+          }
+        },
+        {
+          "id": "boss2",
+          "op": "add",
+          "shape": {
+            "cylinder": {
+              "radius": "boss_d / 2",
+              "height": "hgt - wall"
+            }
+          },
+          "at": [
+            "-(len / 2 - inset)",
+            "wid / 2 - inset",
+            "wall"
+          ],
+          "pattern": {
+            "circle": {
+              "axis": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "count": 2.0,
+              "deg": 180.0
+            }
+          }
+        },
+        {
+          "id": "pilot",
+          "op": "cut",
+          "shape": {
+            "cylinder": {
+              "radius": "screw_d / 2",
+              "height": 12.0
+            }
+          },
+          "at": [
+            "len / 2 - inset",
+            "wid / 2 - inset",
+            "hgt - 11"
+          ],
+          "pattern": {
+            "circle": {
+              "axis": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "count": 2.0,
+              "deg": 180.0
+            }
+          }
+        },
+        {
+          "id": "pilot2",
+          "op": "cut",
+          "shape": {
+            "cylinder": {
+              "radius": "screw_d / 2",
+              "height": 12.0
+            }
+          },
+          "at": [
+            "-(len / 2 - inset)",
+            "wid / 2 - inset",
+            "hgt - 11"
+          ],
+          "pattern": {
+            "circle": {
+              "axis": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "count": 2.0,
+              "deg": 180.0
+            }
+          }
+        },
+        {
+          "id": "cable",
+          "op": "cut",
+          "shape": {
+            "cylinder": {
+              "radius": "cable_d / 2",
+              "height": "wall + 2"
+            }
+          },
+          "place": [
+            {
+              "turn": {
+                "axis": [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                "deg": 90.0
+              }
+            },
+            {
+              "move": [
+                "len / 2 - wall - 1",
+                0.0,
+                "hgt / 2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lid",
+      "material": "al6061-t6",
+      "ports": {
+        "under": {
+          "at": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "ref": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "features": [
+        {
+          "id": "plate",
+          "op": "new",
+          "shape": {
+            "extrude": {
+              "outline": {
+                "rectangle": {
+                  "length": "len",
+                  "width": "wid",
+                  "corner_radius": "corner_r"
+                }
+              },
+              "height": "lid_t"
+            }
+          }
+        },
+        {
+          "id": "screw",
+          "op": "cut",
+          "shape": {
+            "cylinder": {
+              "radius": 1.7,
+              "height": "lid_t + 2"
+            }
+          },
+          "at": [
+            "len / 2 - inset",
+            "wid / 2 - inset",
+            -1.0
+          ],
+          "pattern": {
+            "circle": {
+              "axis": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "count": 2.0,
+              "deg": 180.0
+            }
+          }
+        },
+        {
+          "id": "screw2",
+          "op": "cut",
+          "shape": {
+            "cylinder": {
+              "radius": 1.7,
+              "height": "lid_t + 2"
+            }
+          },
+          "at": [
+            "-(len / 2 - inset)",
+            "wid / 2 - inset",
+            -1.0
+          ],
+          "pattern": {
+            "circle": {
+              "axis": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "count": 2.0,
+              "deg": 180.0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "text": "Whole box under 90 g",
+      "measure": "mass_kg",
+      "max": 0.09
+    },
+    {
+      "text": "Fits a 120 x 60 x 35 mm bay (height)",
+      "measure": "size_z_mm",
+      "max": 35.0
+    },
+    {
+      "text": "Lid sits on the rim with no gap",
+      "measure": "mate_gap_mm:Lid on tray",
+      "max": 0.01
+    }
+  ],
+  "mates": [
+    {
+      "name": "Lid on tray",
+      "part": "Lid",
+      "port": "under",
+      "to": "Tray",
+      "to_port": "rim"
+    }
+  ]
+}

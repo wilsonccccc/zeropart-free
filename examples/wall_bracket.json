@@ -1,0 +1,58 @@
+{
+  "format": "xlight-design/1",
+  "name": "Wall bracket",
+  "parameters": {
+    "plate_t": { "value": 6, "unit": "mm", "min": 3, "max": 12, "note": "Thickness of base, upright and gusset" },
+    "base_length": { "value": 80, "unit": "mm", "min": 60, "max": 160, "note": "Length of the base plate" },
+    "width": { "value": 40, "unit": "mm", "min": 20, "max": 80, "note": "Width of the bracket" },
+    "upright_height": { "value": 50, "unit": "mm", "min": 30, "max": 120, "note": "Height of the upright above the base" },
+    "gusset": { "expr": "upright_height - 16", "unit": "mm", "note": "Leg length of the triangular gusset" },
+    "hole_d": { "value": 5.4, "unit": "mm", "min": 3, "max": 9, "note": "Clearance hole for an M5 screw" },
+    "x0": { "expr": "-base_length / 2 + plate_t", "unit": "mm", "note": "Inner face of the upright" },
+    "load_height": { "expr": "upright_height - 10", "unit": "mm", "note": "Where the load acts on the upright" },
+    "load_n": { "value": 200, "unit": "N", "note": "Shelf load on the upright (assumed)" }
+  },
+  "parts": [
+    {
+      "name": "Bracket",
+      "material": "al6061-t6",
+      "density_kg_m3": 2700,
+      "features": [
+        { "id": "base", "op": "new",
+          "shape": { "extrude": { "outline": { "rectangle": { "length": "base_length", "width": "width", "corner_radius": 4 } }, "height": "plate_t" } } },
+        { "id": "upright", "op": "add",
+          "shape": { "box": { "size": ["plate_t", "width", "upright_height"], "centered": [true, true, false] } },
+          "at": ["-base_length / 2 + plate_t / 2", 0, "plate_t"] },
+        { "id": "gusset", "op": "add", "note": "A triangle drawn flat, stood up on its edge, centred on the bracket.",
+          "shape": { "extrude": { "outline": { "polygon": { "points": [[0, 0], ["gusset", 0], [0, "gusset"]] } }, "height": "plate_t" } },
+          "place": [{ "turn": { "axis": [1, 0, 0], "deg": 90 } }],
+          "at": ["x0", "plate_t / 2", "plate_t"] },
+        { "id": "hole1", "op": "cut",
+          "shape": { "cylinder": { "radius": "hole_d / 2", "height": "plate_t + 2" } },
+          "at": ["base_length / 8", 0, -1] },
+        { "id": "hole2", "op": "cut",
+          "shape": { "cylinder": { "radius": "hole_d / 2", "height": "plate_t + 2" } },
+          "at": ["base_length * 0.35", 0, -1] }
+      ]
+    }
+  ],
+  "calcs": [
+    { "id": "sec", "name": "Upright section: second moment of area", "use": "section", "inputs": { "shape": "rectangle", "b": "width", "h": "plate_t" }, "take": "I_mm4", "unit": "mm4" },
+    { "id": "al", "name": "Bracket material: stiffness", "use": "material", "inputs": { "name": "al6061-t6" }, "take": "modulus_gpa", "unit": "GPa" },
+    { "id": "bend", "name": "Upright bending stress", "use": "beam", "take": "max_stress_mpa", "unit": "MPa",
+      "inputs": { "case": "cantilever_end_load", "length_mm": "load_height", "load_n": "load_n", "modulus_gpa": "al.modulus_gpa", "I_mm4": "sec.I_mm4", "c_mm": "sec.c_mm" },
+      "basis": "the load at load_height, gusset ignored (conservative)" },
+    { "name": "Upright margin on yield", "use": "margin_of_safety", "inputs": { "allowable": "al.yield_mpa", "applied": "bend.max_stress_mpa", "factor": 1.5 }, "unit": "", "min": 0 }
+  ],
+  "requirements": [
+    { "text": "Mass under 0.1 kg", "measure": "mass_kg", "max": 0.1 },
+    { "text": "Upright does not yield", "measure": "calc:Upright margin on yield", "min": 0 },
+    { "text": "Stress analysis: margin on yield", "measure": "fea_margin:Upright under the shelf load", "min": 0 }
+  ],
+  "analyses": [
+    { "name": "Upright under the shelf load", "part": "Bracket", "element_mm": 2,
+      "fixed": [{ "min": ["-base_length / 2", "-width / 2", 0], "max": ["base_length / 2", "width / 2", 0] }],
+      "loads": [{ "box": { "min": ["-base_length / 2", "-width / 2", "plate_t + upright_height - 4"], "max": ["x0", "width / 2", "plate_t + upright_height"] },
+                  "force_n": ["load_n", 0, 0] }] }
+  ]
+}

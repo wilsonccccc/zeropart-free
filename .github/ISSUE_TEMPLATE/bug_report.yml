@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report a bug, crash, geometry issue, or MCP error in ZeroPart Free
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: ZeroPart Free Version & OS
+      placeholder: "e.g. ZeroPart Free 4.0.4, Windows 11 24H2 (RTX 3050 4GB)"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Desktop UI / 3D Viewport
+        - Geometry / Sketch / Modeling
+        - AI / MCP Integration (Claude, Antigravity, Cursor, Codex, etc.)
+        - Export (STL / 3MF)
+        - Installer / Auto-Updater
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction Steps
+      description: Clear step-by-step instructions to reproduce the issue.
+      placeholder: |
+        1. Open ...
+        2. Run ...
+        3. Observed error ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostic Bundle / Screenshots
+      description: Use **Help → Export Diagnostic Bundle (.zip)** in ZeroPart (redacts paths & API keys automatically) and drag-and-drop it here.

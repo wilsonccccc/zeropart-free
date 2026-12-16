@@ -1,0 +1,93 @@
+<p align="center">
+  <img src="assets/banner.png" alt="ZeroPart — AI-Native Parametric CAD" width="100%" />
+</p>
+
+<h1 align="center">ZeroPart Free</h1>
+
+<p align="center">
+  <strong>AI-Native Parametric B-Rep CAD — Built Offline-First for Real Engineering.</strong><br/>
+  <em>"The best part is no part."</em>
+</p>
+
+<p align="center">
+  <a href="https://github.com/NoLucas/Zeropart-demo/releases"><img src="https://img.shields.io/github/v/release/NoLucas/Zeropart-demo?include_prereleases&label=Download&color=0ea5e9" alt="Download Latest Release" /></a>
+  <a href="EULA-FREE.txt"><img src="https://img.shields.io/badge/License-ZeroPart%20Free%20(Personal)-22c55e" alt="License" /></a>
+  <a href="https://zeropart.dev"><img src="https://img.shields.io/badge/Website-zeropart.dev-111827" alt="Website" /></a>
+  <a href="https://x.com/zeropartcad"><img src="https://img.shields.io/badge/X-@zeropartcad-000000" alt="X" /></a>
+</p>
+
+---
+
+> **Repository Scope:** This public repository distributes official **ZeroPart Free** desktop installers ([Releases](https://github.com/NoLucas/Zeropart-demo/releases)), starter CAD designs ([`examples/`](examples/)), engineering prompt templates ([`docs/PROMPT_LIBRARY.md`](docs/PROMPT_LIBRARY.md)), and community issue tracking. ZeroPart's core engine source code is proprietary and maintained privately.
+
+## Download
+
+> **Upcoming v4.0.4 GA Free Installers:** Signed Windows (`.exe` / `.msi`) and macOS (`.dmg`) **ZeroPart Free** installers are publishing to [GitHub Releases](https://github.com/NoLucas/Zeropart-demo/releases) immediately upon `v4.0.4 GA` signoff. **Watch / Star** this repository to be notified automatically when the first installer drops.
+
+| Platform | Installer | Verification |
+|---|---|---|
+| **Windows 10 / 11 (x64)** | `ZeroPart-Free_4.0.4_x64-setup.exe` / `.msi` | `SHA256SUMS-free.txt` |
+| **macOS (Apple Silicon)** | `ZeroPart-Free_4.0.4_aarch64.dmg` | `SHA256SUMS-free.txt` |
+
+---
+
+## Why ZeroPart?
+
+Most "AI 3D" tools generate hollow meshes that break the moment you try to machine, bolt, or 3D-print them. **ZeroPart** pairs a native parametric B-Rep CAD kernel with a fail-closed Model Context Protocol (MCP) engine so AI coding agents design real, manufacturable geometry — locally on your machine.
+
+- **Real Parametric B-Rep Solids** — Exact faces, holes, fillets, shells, sweeps, revolves, mates, and 2D constrained sketches (`Under` / `Fully Defined` / `Over` color discipline).
+- **Fail-Closed Engineering Verification** — ZeroPart refuses to mark designs "done" when parts interfere, float, violate constraints, or skip visual inspection.
+- **100% Offline-First & Private** — Your CAD files stay on your local disk. No mandatory cloud upload, no telemetry, no account wall to open your own designs.
+- **Data Non-Hostage Guarantee** — Opening, viewing, editing, and saving your `.zeropart` / `.json` designs is **permanently free**, even if you ever downgrade from a paid edition.
+- **7-Client MCP Auto-Connect** — One-click setup for **Claude Code**, **Claude Desktop**, **Antigravity**, **Cursor**, **Codex**, **Windsurf**, and **VS Code**.
+
+---
+
+## 60-Second Quickstart
+
+1. **Install** `ZeroPart Free` from [Releases](https://github.com/NoLucas/Zeropart-demo/releases) and launch the app.
+2. **Connect Your AI (1 Click)** — In the Welcome dialog (or *Settings → AI & MCP*), click **Connect** for your AI client (`Claude Code`, `Claude Desktop`, `Antigravity`, `Cursor`, `Codex`, `Windsurf`, or `VS Code`).
+3. **Open a Starter or Prompt** — Open any file in [`examples/`](examples/) (such as [`wall_bracket.json`](examples/wall_bracket.json) or [`hinged_arm.json`](examples/hinged_arm.json)), or paste a prompt from [`docs/PROMPT_LIBRARY.md`](docs/PROMPT_LIBRARY.md) into your AI client.
+4. **Pick a Quality Tier** — Choose `Auto` (AI selects the right level) or `L1`–`L3` right in the composer, inspect the live 3D model, and export `.stl` / `.3mf`.
+
+---
+
+## Editions: Free vs Pro vs Ultra vs Team
+
+ZeroPart uses a simple, permanent 4-tier model (no credit card required for `Free`, no expiring trial traps, and **seamless in-place upgrade** sharing `~/.zeropart` settings and `.zeropart` files):
+
+| Capability | **Free** *(This Repo)* | **Pro** | **Ultra** | **Team** |
+|---|:---:|:---:|:---:|:---:|
+| License & Use | Personal / Non-Commercial | Commercial (up to 2 PCs) | Commercial R&D (up to 3 PCs) | Commercial Per-Seat |
+| Open, View, Edit & Save `.zeropart` / `.json` | Always Free | Always Free | Always Free | Always Free |
+| Parametric B-Rep Modeling & 2D Sketch DOF | Up to 15 parts | Unlimited (500–5,000+ XLM2/LOD) | Unlimited | Unlimited |
+| 7-Client MCP Auto-Connect & Visual Inspection | Included | Included | Included | Included |
+| Quality Tiers (`Auto` + Explicit Levels) | `Auto`, `L1`–`L3` | `Auto`, `L1`–`L5` (Production) | `Auto`, `L1`–`L7` (Class-A & Flight) | `Auto`, `L1`–`L7` |
+| Exports | Basic STL / 3MF | STEP (AP214/242), UTF-8 DXF, 2D PDF, Slicer 3MF, Gerber, GLB, AR QR, IKEA Manual, HTML Viewer | All Pro + GPU Video Render | All Ultra |
+| SW/NX Check-Mate, Rollback, Family Table, DFM & Cost Heatmap | — | Included | Included | Included |
+| Static & Thermal `tet10` FEA + Enclosure / Gridfinity / Soft Jaws | — | Included | Included | Included |
+| Scan-to-CAD Studio (`.glb`/`.ply`/`.e57`/`.las`, 1-Photo, 2D/3DGS, Broken-Part Heal) | — | — | Included | Included |
+| Full Multiphysics (3D CFD-CHT, TPMS Porous, 3D EM/RF, Optics/STOP, Space, MBD Toybox, 3D Monte Carlo Stackup) | — | — | Included | Included |
+| Colab GPU Worker Offload & Visual Refinement | — | — | Included | Included |
+| Git 3D Red/Green PR Diff, Headless CI, Shared Shop Rules, Team Catalogs & Air-Gapped Offline `.lic` | — | — | — | Included |
+| Offline Signed License Grace Period | Permanent Free | 14-Day Offline Grace | 14-Day Offline Grace | 30-Day / Permanent Offline |
+
+Learn more about `Pro`, `Ultra`, and `Team` at **[zeropart.dev](https://zeropart.dev)**.
+
+---
+
+## Included Resources
+
+- **[`examples/`](examples/)** — Ready-to-open parametric designs (`wall_bracket.json`, `hinged_arm.json`, `sensor_box.json`).
+- **[`docs/PROMPT_LIBRARY.md`](docs/PROMPT_LIBRARY.md)** — 20 copy-paste engineering prompts across 3D printing, mechanisms, enclosures, reverse engineering, thermal/FEA, and robotics.
+- **[`EULA-FREE.txt`](EULA-FREE.txt)** — ZeroPart Free Edition License Agreement and engineering safety disclaimer.
+- **[`SECURITY.md`](SECURITY.md)** — Security vulnerability disclosure policy.
+
+---
+
+## Support & Community
+
+- **Bug Reports & Feature Requests:** Open an issue in this repository using the provided templates (attach ZeroPart's 1-click anonymized Diagnostic Bundle `.zip` for fast reproduction).
+- **Email:** `support@zeropart.dev` · `hello@zeropart.dev` · `legal@zeropart.dev`
+- **X (Twitter):** [@zeropartcad](https://x.com/zeropartcad)
+- **Website:** [https://zeropart.dev](https://zeropart.dev)

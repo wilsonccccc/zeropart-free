@@ -1,0 +1,18 @@
+name: Feature Request
+description: Suggest an engineering capability, UX improvement, or AI workflow enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Engineering Workflow / Problem
+      description: What real-world CAD or AI workflow are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+    validations:
+      required: true

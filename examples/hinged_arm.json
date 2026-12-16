@@ -1,0 +1,32 @@
+{
+  "format": "xlight-design/1",
+  "name": "Hinged arm on a post",
+  "parameters": {
+    "post_h": { "value": 50, "unit": "mm", "min": 30, "max": 120, "note": "Height of the post" },
+    "arm_l": { "value": 60, "unit": "mm", "min": 30, "max": 150, "note": "Length of the arm from its pin" }
+  },
+  "parts": [
+    { "name": "Base", "material": "al6061-t6",
+      "ports": { "top": { "at": [0, 0, 6], "axis": [0, 0, 1] } },
+      "features": [{ "id": "plate", "op": "new", "shape": { "box": { "size": [80, 60, 6], "centered": [true, true, false] } } }] },
+    { "name": "Post", "material": "al6061-t6",
+      "ports": { "foot": { "at": [0, 0, 0], "axis": [0, 0, -1] },
+                 "pin": { "at": [0, 5, "post_h - 5"], "axis": [0, 1, 0], "ref": [0, 0, 1] } },
+      "features": [{ "id": "bar", "op": "new", "shape": { "box": { "size": [10, 10, "post_h"], "centered": [true, true, false] } } }] },
+    { "name": "Arm", "material": "al6061-t6", "note": "Drawn lying along +x; its pin hole is on its -y side face.",
+      "ports": { "pin": { "at": [0, -4, 0], "axis": [0, -1, 0], "ref": [0, 0, 1] },
+                 "tip": { "at": ["arm_l", 0, 0], "axis": [1, 0, 0] } },
+      "features": [{ "id": "bar", "op": "new", "shape": { "box": { "size": ["arm_l", 8, 8], "centered": [false, true, true] } } }] },
+    { "name": "Pad", "material": "ti-6al-4v",
+      "ports": { "back": { "at": [0, 0, 0], "axis": [0, 0, -1] } },
+      "features": [{ "id": "disc", "op": "new", "shape": { "cylinder": { "radius": 6, "height": 4 } } }] }
+  ],
+  "mates": [
+    { "part": "Post", "port": "foot", "to": "Base", "to_port": "top" },
+    { "name": "Arm hinge", "part": "Arm", "port": "pin", "to": "Post", "to_port": "pin", "type": "revolute", "range_deg": [0, -60] },
+    { "part": "Pad", "port": "back", "to": "Arm", "to_port": "tip" }
+  ],
+  "requirements": [
+    { "text": "The arm sits on its pin", "measure": "mate_gap_mm:Arm hinge", "max": 0.5 }
+  ]
+}
