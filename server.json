@@ -1,0 +1,111 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.zeropart/zeropart-cad",
+  "title": "ZeroPart CAD — Local Parametric B-Rep, FEA & ECAD MCP Server",
+  "description": "100% local-first AI-native parametric B-Rep CAD (SMLib 1.0.2), converged tet10 FEA, CNC DFM, flat-plate DXF, and 4-layer ECAD MCP server with 21 core tools and 0% AI token markup.",
+  "version": "4.0.9",
+  "websiteUrl": "https://zeropart.dev",
+  "repository": {
+    "url": "https://github.com/zeropartcad/zeropart-free",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://zeropart.dev/media/images/zeropart-favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"],
+      "theme": "dark"
+    },
+    {
+      "src": "https://zeropart.dev/media/images/zeropart-favicon-96.png",
+      "mimeType": "image/png",
+      "sizes": ["96x96"],
+      "theme": "dark"
+    },
+    {
+      "src": "https://zeropart.dev/media/images/zeropart-favicon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"],
+      "theme": "dark"
+    }
+  ],
+  "_meta": {
+    "dev.zeropart/server": {
+      "distribution": "native-desktop-installer",
+      "downloadUrl": "https://zeropart.dev/download",
+      "publicFreeInstallerVersion": "4.0.4",
+      "installerExeUrl": "https://github.com/zeropartcad/zeropart-free/releases/download/v4.0.4/ZeroPart-Free_4.0.4_x64-setup.exe",
+      "installerMsiUrl": "https://github.com/zeropartcad/zeropart-free/releases/download/v4.0.4/ZeroPart-Free_4.0.4_x64_en-US.msi",
+      "platforms": [
+        "windows-x64"
+      ],
+      "plannedPlatforms": [
+        "macos-arm64"
+      ],
+      "transport": {
+        "type": "stdio",
+        "binary": "xl-mcp",
+        "description": "Bundled local stdio MCP bridge (xl-mcp) shipped inside the ZeroPart desktop application. Auto-attaches to installed AI coding agents in one click on the ZeroPart Home screen with 0% AI token markup and zero cloud CAD uploads.",
+        "exampleMcpConfig": {
+          "mcpServers": {
+            "zeropart-cad": {
+              "command": "xl-mcp",
+              "args": ["--stdio"]
+            }
+          }
+        }
+      },
+      "supportedClients": [
+        "Claude Code",
+        "Codex CLI",
+        "Antigravity CLI",
+        "OpenCode",
+        "Gemini CLI",
+        "Grok Build",
+        "Windsurf",
+        "VS Code"
+      ],
+      "documentation": {
+        "guides": "https://zeropart.dev/guides",
+        "benchmarks": "https://zeropart.dev/benchmarks",
+        "tools": "https://zeropart.dev/tools",
+        "comparisons": "https://zeropart.dev/vs",
+        "changelog": "https://zeropart.dev/changelog",
+        "pricing": "https://zeropart.dev/pricing",
+        "llmsTxt": "https://zeropart.dev/llms.txt",
+        "llmsFullTxt": "https://zeropart.dev/llms-full.txt"
+      },
+      "capabilities": {
+        "coreToolCount": 21,
+        "toolsListPayloadMaxKb": 25,
+        "onDemandSchemaTool": "command.schema",
+        "kernel": "SMLib 1.0.2",
+        "localOnly": true,
+        "aiTokenMarkupPercent": 0,
+        "coreTools": [
+          "app_describe",
+          "app_guide",
+          "check_dfm",
+          "command_run",
+          "design_build",
+          "design_create",
+          "design_done",
+          "design_edit",
+          "design_inspect",
+          "design_read",
+          "design_repair",
+          "design_set_parameters",
+          "design_update",
+          "design_validate",
+          "export_step",
+          "library_pick",
+          "library_search",
+          "measure_query",
+          "part_insert",
+          "version_undo",
+          "view_picture"
+        ]
+      }
+    }
+  }
+}
