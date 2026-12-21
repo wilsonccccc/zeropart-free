@@ -3,6 +3,8 @@
 </p>
 
 <h1 align="center">ZeroPart Free</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zeropartcad-zeropart-free-5f8bef65/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zeropartcad-zeropart-free-5f8bef65)
+
 
 <p align="center">
   <strong>Local-First AI-Native Parametric B-Rep CAD (SMLib 1.0.2) — Converged <code>tet10</code> FEA, CNC DFM, Flat-Plate DXF &amp; 4-Layer ECAD over Local MCP / ACP.</strong><br/>
